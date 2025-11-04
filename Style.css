@@ -1,0 +1,160 @@
+@charset "UTF-8";
+body  { 
+ font-family: "Oranienbaum", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+	color: black;
+	  margin: 0;
+	font-weight: 300;
+	background-color: mintcream;
+}
+
+a{
+	color: blue;
+	text-decoration: none;
+}
+
+a:hover{
+	 color: blue;
+}
+
+h1  {
+  font-family: "STIX Two Text", serif;
+  font-weight: 700;
+  font-style: normal;
+  color: black;
+	font-size: 2em;
+}
+
+	
+h2  {
+	font-family: "STIX Two Text";
+	color: red;
+}
+
+
+.stix-two-text-<uniquifier>{
+  font-family: "STIX Two Text", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+
+
+a.button {
+    background-color: lightpink;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 10px 8px;
+    border-radius: 5px;
+}
+
+a.button:hover{
+	color: black;
+	background-color: white;
+	text-decoration: none;
+}
+.center {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: black;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: indianred;
+}
+
+ul li a.active {
+  background-color: whitesmoke;
+}
+
+ul li {
+  float: left;
+  border-right: 1px solid #bbbbbb;
+	width: 24%;
+}
+
+ul li:last-child {
+  border-right: none;
+}
+
+nav {
+	position: fixed;
+	margin: 0;
+	top: 0;
+	width: 100%;
+}
+
+img{
+	padding: 30px;
+}
+
+img {
+  display: block;
+  margin: auto;
+  width: 50%;
+}
+
+
+.leftimage{
+	float: left;
+	padding-right: 40px;
+	padding-bottom: 40px;
+	padding-top: 40px;
+}
+
+.rightimage{
+	float: right;
+	padding-right: 40px;
+	padding-bottom: 40px;
+	padding-top: 40px;
+}
+
+footer{
+	background-image: url("Background for Header copy.png")
+	color: black;
+	text-align: center;
+	/*position: fixed;
+	bottom: 0;*/
+	width: 100%;
+	padding: 40px
+}
+
+header{
+	padding: 5%;
+	background-image: url("Background for Header copy.png")
+}
+
+section {
+	padding: 15%;
+}
+q {
+	color: blue;
+	font-size: 1.Sem;
+	letter-spacing: 3px;
+}
